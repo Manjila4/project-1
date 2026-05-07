@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+*{
+    font-family: "DM Sans", sans-serif;
+
+}
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+nav{
+    background-color:black;
+}
+.navigation{
+    width: 90%;
+    margin: 0px auto;
+    display:flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    align-items: center;
+    
+}
+/* .logo{
+    background-color: red;
+} */
+
+.logo img{
+height:50px;
+width: fit-content;
+left: auto;
+/* aspect-ratio: square; */
+}
+
+.nav_items{
+    display:flex;
+    align-items: middle;
+    gap: 20px;
+    
+}
+
+.nav_items a{
+    color:#727272;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 19px;
+    font-weight: 500;
+    justify-content: middle;
+}
+
+.consultant_button{
+display: flex;
+gap: 20px;
+align-items: center;
+margin: 10px;
+text-align: center;
+justify-content: center;
+}
+
+
+
+.consultant_button button{
+border: none;
+padding: 10px 25px;
+border-radius: 25px;
+font: size 14px ;
+font-weight: 600;
+padding: 10px 20px;
+align-self: flex-start;
+cursor: pointer;
+background-color: goldenrod;
+cursor: pointer;
+/* align-items: center; */
+}
