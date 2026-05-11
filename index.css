@@ -1,73 +1,262 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+:root{
+    --primary-color:#030712;
+    --color-white: rgb(219, 217, 217);
+    --secondary-color:#A87A2A;
+}
 *{
     font-family: "DM Sans", sans-serif;
-
 }
 body{
     margin: 0px;
     padding: 0px;
 }
-
 nav{
-    background-color:black;
+    background-color:#030712;
 }
+
 .navigation{
     width: 90%;
     margin: 0px auto;
-    display:flex;
+    display: flex;
     justify-content: space-between;
-    padding: 15px 30px;
-    align-items: center;
-    
 }
-/* .logo{
-    background-color: red;
-} */
-
 .logo img{
-height:50px;
-width: fit-content;
-left: auto;
-/* aspect-ratio: square; */
+    height: 80px;
+    width: fit-content;
+    /* aspect-ratio: square; */
 }
 
 .nav_items{
-    display:flex;
-    align-items: middle;
-    gap: 20px;
-    
+    display: flex;
+    align-items: center;
+    gap: 30px;
 }
-
 .nav_items a{
-    color:#727272;
+    color:rgb(219, 217, 217);
     text-decoration: none;
     text-transform: capitalize;
-    font-size: 19px;
+    font-size: 20px;
     font-weight: 500;
-    justify-content: middle;
+}
+.consultant_button div svg{
+    color: rgb(219, 217, 217) !important;
 }
 
 .consultant_button{
-display: flex;
-gap: 20px;
-align-items: center;
-margin: 10px;
-text-align: center;
-justify-content: center;
+    display: flex;
+    gap:20px;
+    align-items: center;
+}
+.consultant_button .button{
+    border: none;
+    padding: 10px 30px;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #A87A2A;
+    color: white;
+    position:relative;
+    overflow:clip;
+    transition: all .3s ease-in-out;
+}
+.consultant_button .button .button_text {
+   position: relative;
+   top: 0px;
+   left: 0px;
+   z-index: 1;
+}
+.consultant_button .button .hov_button{
+    background-color: red;
+    height:100%;
+    width:0%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    content:"";
+    contain:"";
+    transition: all .3s ease-in-out;
+}
+.consultant_button .button:hover{
+    color: #A87A2A;
+}
+.consultant_button .button:hover .hov_button{
+    width:100%;
+}
+.menu{
+    display:none;
+}
+
+
+/* HERO SECTION */
+.hero{
+    width:100%;
+    height:600px;
+    background-color: green;
+    padding:10px 0px;
+    background-image: url(Resources/logo-light.jpeg);
+}
+
+.hero::after {
+    height: 100%;
+    width:100%;
+    contain:"";
+    content:"";
+    position: absolute;
+    top:0px;
+    left:0px;
+    background-color: rgba(0,0,0,0.434);
+
+}
+
+
+.hero-top{
+    display: flex;
+    gap:10px;
+    align-items: center;
+    color:white;
+    background-color: rgba(255,255,255,0.213);
+    width:fit-content;
+    border-radius: 20px;
+    padding: 10px 30px;
+    text-transform: capitalize;
+    font-weight: 600;
+    font-size: 14px;
+
+
+}
+.hero-top svg{
+    color:var(--secondary-color) !important;
+
+}
+.hero_body{
+    width: 90%;
+    height:50%;
+    margin:0px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:30px;
+    position: relative;
+    z-index: 1;
+}
+.hero_title{
+    font-family: "Playfair", serif;
+    font: size 58px;
+    font-weight: 600;
+    width: 40%;
+    color: white;
+}
+.hero_description{
+    width:45%;
+    font-weight: 600;
+    font-size: 20px;
+    color:var(--color-white)
+
+
+    }
+
+.hero_cta{
+    display: flex;
+    gap:10px;
+    align-items: center;
+}
+
+.hero_button{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
 }
 
 
 
-.consultant_button button{
-border: none;
-padding: 10px 25px;
-border-radius: 25px;
-font: size 14px ;
-font-weight: 600;
-padding: 10px 20px;
-align-self: flex-start;
-cursor: pointer;
-background-color: goldenrod;
-cursor: pointer;
-/* align-items: center; */
+.hero_button .second{
+    padding: 10px 30px;
+    border: none;
+    border-radius: 20px;
+    background-color:  rgb(219, 217, 217);
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    font-size: 16px;
+    font-weight: 700;
+}
+.hero_button .primary{
+    background-color: #A87A2A;
+    backdrop-filter: blur(0px) !important;
+    -webkit-backdrop-filter: blur(0px) !important;
+    font-size: 16px;
+    font-weight: 700;
+    color: rgb(219, 217, 217);
+    text-transform: capitalize;
+    display:flex;
+    align-items: center;
+    gap:30px;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+.hero_cta{
+    display: flex;
+    gap:10px;
+    align-items: center;
+    
+}
+.hero_cta div{
+    padding:15px 30px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: rgb(219, 217, 217) ;
+    position: relative;
+    overflow: clip;
+}
+.hero_cta div p{
+    position: relative;
+    z-index: 1;
+    margin: 0px;
+    padding:0px;
+}
+.hero_cta div::after{
+    position: absolute;
+    height:100%;
+    background-color: white;
+    content:"";
+    top:0px;
+    left:0px;
+    contain:"";
+    /* z-index: -1; */
+    filter: blur(50px);
+}
+.primary svg{
+    height:20px !important;
+    width:20px !important;
+    
+}
+.hero_cta div:first-child{
+    background-color: #A87A2A;
+    color: rgb(219, 217, 217);
+
+    
+}
+
+/* MEDIA QUERY */
+@media(max-width:480px){
+    .navigation{
+    padding: 12px 0px;
+}
+.logo img{
+    height: 30px;
+}
+.nav_items{
+    display: none;
+}
+.consultant_button{
+    display: none;
+}
+.menu{
+    display:block;
+    color: rgb(219, 217, 217);
+    cursor:pointer;
+}
 }
